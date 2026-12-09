@@ -2,7 +2,7 @@
 
 **Transforming raw supplier and sales data into a structured BI model that analyzes $9.68M in operational revenue, $4.02M in gross margin and profitability performance across 5 suppliers and 3 sales teams.**
 
-![Power BI](https://img.shields.io/badge/Power%20BI-Desktop-F2C811?logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/Language-DAX-7B7FDC) ![Status](https://img.shields.io/badge/Status-Complete-3FB58F) ![License](https://img.shields.io/badge/License-MIT-lightgrey)
+![Power BI](https://img.shields.io/badge/Power%20BI-Desktop-F2C811?logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/Language-DAX-7B7FDC) ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
 ---
 
@@ -84,7 +84,7 @@ Power Query performs header promotion, removal of three preamble rows in the rev
 
 | Table | Role | Rows | Details |
 | --- | --- | --- | --- |
-| `Revenue` | Fact | 146,151 lines / 30,847 orders | Order Date, Due Date, Order Number, Product ID, Salesperson ID, Qty Items, Unit Price, Sales Amount |
+| `Revenue` | Fact | 146,152 lines / 30,848 orders | Order Date, Due Date, Order Number, Product ID, Salesperson ID, Qty Items, Unit Price, Sales Amount |
 | `dProduct` | Dimension | 667 | Product ID, Product, Group (23), Category (Food/Drinks), Unit Cost, Supplier, Image |
 | `Supplier` | Dimension | 5 | Supplier name and logo URL |
 | `dsalesperson` | Dimension | 12 | Salesperson ID, Supervisor (5), Team (Retail / Wholesales / Online) |
@@ -114,8 +114,8 @@ The PBIX contains three pages:
 | Page | Status | Contents |
 | --- | --- | --- |
 | **Revenue And Gross Margin** | Live, 14 visuals | Revenue / Gross Margin / Margin % cards + best-month cards, three monthly area charts, supplier/product pivot, team-by-category bar chart, date and salesperson slicers |
-| **Income Statement** | Hidden design placeholder | SVG background only, no visuals |
-| **Simulation** | Hidden design placeholder | SVG background only, no visuals |
+| **Income Statement** | Visible, empty | SVG background only, no visuals |
+| **Simulation** | Visible, empty | SVG background only, no visuals |
 
 ---
 
