@@ -6,6 +6,10 @@ A Power BI dashboard that analyzes $9.68M in operational revenue, $4.02M in gros
 
 The dashboard is built from the product and revenue workbooks in `data/`. It reports revenue and gross margin by month, supplier, product group, category and sales team. The figures below are computed from the committed workbooks.
 
+## Data source
+
+The product and revenue workbooks in `data/` come from a third-party sales dataset used for this project.
+
 ## Project structure
 
 ```
