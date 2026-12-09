@@ -74,9 +74,9 @@ Power Query performs header promotion, removal of three preamble rows in the rev
 | `dProduct[Supplier]` | `Supplier[Supplier]` | Many-to-one |
 | `Revenue[Salesperson ID]` | `dsalesperson[Salesperson ID]` | Many-to-one |
 | `Revenue[Due Date]` | `dCalendar[Date]` | Many-to-one |
-| `Revenue[Order Date]` | Hidden local date table used by the Order Date slicer | Many-to-one |
+| `Revenue[Order Date]` | Hidden local date table from auto date/time | Many-to-one |
 
-`dCalendar` is a DAX-generated date table used for month labels and the Due Date hierarchy slicer; the Order Date slicer uses a separate hidden local date table. These two date relationships are present in the model but are omitted by `pbixray.relationships` because the date tables are system-flagged. This is why best-month results differ depending on which date slicer is active.
+`dCalendar` is a DAX-generated date table related to `Revenue[Due Date]`, used for the month labels and the date hierarchy slicer. `Revenue[Order Date]` has a separate hidden local date table from Power BI's auto date/time. Both date relationships exist in the model but are omitted by `pbixray.relationships` because the date tables are system-flagged. Because the best-month cards apply a TopN over `dCalendar[Month]`, each card shows the best month within the period selected in the date slicer.
 
 ---
 
@@ -84,7 +84,7 @@ Power Query performs header promotion, removal of three preamble rows in the rev
 
 | Table | Role | Rows | Details |
 | --- | --- | --- | --- |
-| `Revenue` | Fact | 146,152 lines / 30,848 orders | Order Date, Due Date, Order Number, Product ID, Salesperson ID, Qty Items, Unit Price, Sales Amount |
+| `Revenue` | Fact | 146,151 lines / 30,847 orders | Order Date, Due Date, Order Number, Product ID, Salesperson ID, Qty Items, Unit Price, Sales Amount |
 | `dProduct` | Dimension | 667 | Product ID, Product, Group (23), Category (Food/Drinks), Unit Cost, Supplier, Image |
 | `Supplier` | Dimension | 5 | Supplier name and logo URL |
 | `dsalesperson` | Dimension | 12 | Salesperson ID, Supervisor (5), Team (Retail / Wholesales / Online) |

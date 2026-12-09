@@ -10,10 +10,10 @@ The Revenue & Gross Margin Analysis Dashboard is a Power BI report built on prod
 - Loads a star schema with `Revenue` as the fact table and `dProduct`, `Supplier`, `dsalesperson` and a DAX-generated `dCalendar` as dimensions.
 - Calculates Revenue, Cost, Gross Margin and Gross Margin % with DAX, plus a dynamic "best month" label driven by TopN filters.
 - Breaks profitability down by supplier (5), product group (23), category (Food / Drinks) and sales team (Retail / Wholesales / Online).
-- Presents one live report page (Revenue & Gross Margin) plus two hidden design placeholders (Income Statement and Simulation).
+- Presents one live report page (Revenue & Gross Margin) plus two empty placeholder pages (Income Statement and Simulation).
 
 ## Data Model
-A star schema with one fact table, four dimensions and five DAX measures. Relationships: Revenue → dProduct → Supplier, and Revenue → dsalesperson.
+A star schema with one fact table, four dimensions and five DAX measures. Relationships: Revenue → dProduct → Supplier, Revenue → dsalesperson, Revenue → dCalendar on Due Date, and Revenue → a hidden local date table on Order Date.
 
 ## Key Findings
 - $9.68M total revenue, $4.02M gross margin, 41.5% blended margin.
